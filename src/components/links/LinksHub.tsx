@@ -282,34 +282,42 @@ export function LinksHub() {
           </div>
         </section>
 
-        {/* Live Products */}
-        <section aria-label="Products" className="mt-7">
+        {/* Founder Portfolios */}
+        <section aria-label="Founder portfolios" className="mt-7">
           <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-muted-foreground">
             <span className="font-mono text-[11px] text-primary">02</span>
             <span aria-hidden className="text-border">
               /
             </span>
-            <span>{t("productsHeading")}</span>
+            <span>{t("portfoliosHeading")}</span>
           </p>
 
-          <div className="mt-3 grid grid-cols-2 gap-3">
-            {site.products.map((product) => (
+          <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
+            {site.founderPortfolios.map((portfolio) => (
               <a
-                key={product.id}
-                href={product.href}
+                key={portfolio.id}
+                href={portfolio.href}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="glass-card-hover group flex flex-col justify-between rounded-2xl p-4"
               >
                 <div className="flex items-center justify-between gap-2">
                   <span className="font-serif text-lg font-bold text-foreground group-hover:text-primary">
-                    {product.title}
+                    {t(`portfolios.${portfolio.id}.title`)}
                   </span>
-                  <ArrowUpRight className="h-4 w-4 text-muted-foreground transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-primary" />
+                  <ArrowUpRight className="h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-primary" />
                 </div>
-                <p className="mt-2 truncate font-mono text-[11px] text-muted-foreground">
-                  {product.domain}
-                </p>
+                <div className="mt-3">
+                  <p className="truncate text-xs text-muted-foreground">
+                    {t(`portfolios.${portfolio.id}.subtitle`)}
+                  </p>
+                  <p
+                    dir="ltr"
+                    className="mt-1 truncate font-mono text-[11px] text-muted-foreground/85"
+                  >
+                    {portfolio.domain}
+                  </p>
+                </div>
               </a>
             ))}
           </div>

@@ -251,6 +251,23 @@ export default function AboutPage() {
     },
   ];
 
+  const founderNotes = [
+    {
+      key: "seif",
+      quote: t("founderNotes.seif.quote"),
+      author: t("founderNotes.seif.author"),
+      role: t("founderNotes.seif.role"),
+      image: "/images/team/seif.webp",
+    },
+    {
+      key: "abdelaziz",
+      quote: t("founderNotes.abdelaziz.quote"),
+      author: t("founderNotes.abdelaziz.author"),
+      role: t("founderNotes.abdelaziz.role"),
+      image: "/images/team/abdelaziz.jpeg",
+    },
+  ];
+
   return (
     <div
       dir={isRtl ? "rtl" : "ltr"}
@@ -407,6 +424,40 @@ export default function AboutPage() {
             {coFoundersBottom.map((member) => (
               <TeamMemberCard key={member.key} member={member} />
             ))}
+          </div>
+
+          {/* Founder Statements */}
+          <div className="mt-12 border-t border-border/50 pt-10">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-primary">
+              {t("founderNotes.kicker")}
+            </p>
+            <div className="mt-5 grid gap-6 md:grid-cols-2">
+              {founderNotes.map((note) => (
+                <figure
+                  key={note.key}
+                  className="surface-card flex flex-col justify-between rounded-2xl p-6 sm:p-7"
+                >
+                  <blockquote className="font-serif text-lg leading-relaxed font-medium text-foreground sm:text-xl">
+                    &ldquo;{note.quote}&rdquo;
+                  </blockquote>
+                  <figcaption className="mt-6 flex items-center gap-3.5 border-t border-border/50 pt-4">
+                    <MemberPortrait
+                      name={note.author}
+                      image={note.image}
+                      size="md"
+                    />
+                    <div>
+                      <p className="text-sm font-semibold text-foreground">
+                        {note.author}
+                      </p>
+                      <p className="text-xs text-muted-foreground">
+                        {note.role}
+                      </p>
+                    </div>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
           </div>
         </section>
 

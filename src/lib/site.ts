@@ -3,7 +3,7 @@ export const site = {
   studioName: "Masons Studio",
   url: "https://wearemasons.com",
   studioUrl: "https://studio.wearemasons.com",
-  email: "wearemasonsteam@gmail.com",
+  email: "hello@wearemasons.com",
   location: "Cairo, Egypt",
   timeZone: "Africa/Cairo",
   mapsUrl: "https://maps.google.com/?q=Cairo,Egypt",
@@ -55,6 +55,23 @@ export const site = {
       domain: "github.com/wearemasons/NAVERIS",
       href: "https://github.com/wearemasons/NAVERIS",
       caseStudyHref: "/case-studies/naveris",
+    },
+  ],
+  founderPortfolios: [
+    {
+      id: "seif",
+      domain: "seifzellaban.com",
+      href: "https://seifzellaban.com/",
+    },
+    {
+      id: "sizif",
+      domain: "sheriflotfy.dev",
+      href: "https://www.sheriflotfy.dev/",
+    },
+    {
+      id: "z3ln",
+      domain: "ahmedk.dev",
+      href: "https://ahmedk.dev/",
     },
   ],
 } as const;

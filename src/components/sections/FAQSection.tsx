@@ -22,6 +22,7 @@ export const FAQSection = () => {
     { index: "02", qKey: "q2.question", aKey: "q2.answer" },
     { index: "03", qKey: "q3.question", aKey: "q3.answer" },
     { index: "04", qKey: "q4.question", aKey: "q4.answer" },
+    { index: "05", qKey: "q5.question", aKey: "q5.answer" },
   ];
 
   useGSAP(

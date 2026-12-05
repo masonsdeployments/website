@@ -31,30 +31,12 @@ const testimonials = [
   },
   {
     tempId: 3,
-    testimonialKey: "t3.text",
-    byKey: "t3.by",
-    imgSrc: "/logo.svg",
-  },
-  {
-    tempId: 4,
     testimonialKey: "t4.text",
     byKey: "t4.by",
     imgSrc: "/images/testimonials/ayman-mosaad.jpeg",
   },
   {
-    tempId: 5,
-    testimonialKey: "t5.text",
-    byKey: "t5.by",
-    imgSrc: "/images/team/abdelaziz.jpeg",
-  },
-  {
-    tempId: 6,
-    testimonialKey: "t6.text",
-    byKey: "t6.by",
-    imgSrc: "/images/team/seif.webp",
-  },
-  {
-    tempId: 7,
+    tempId: 4,
     testimonialKey: "t7.text",
     byKey: "t7.by",
     imgSrc: "/images/testimonials/sayed-safwet.jpeg",
@@ -74,6 +56,7 @@ interface TestimonialCardProps {
   testimonial: Testimonial;
   handleManualMove: (steps: number) => void;
   cardSize: number;
+  isRtl: boolean;
 }
 
 const TestimonialCard: React.FC<TestimonialCardProps> = ({
@@ -81,9 +64,11 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
   testimonial,
   handleManualMove,
   cardSize,
+  isRtl,
 }) => {
   const t = useTranslations("Testimonials");
   const isCenter = position === 0;
+  const direction = isRtl ? -1 : 1;
 
   return (
     <div
@@ -97,12 +82,14 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
       style={{
         width: cardSize,
         height: cardSize,
-        clipPath: `polygon(50px 0%, calc(100% - 50px) 0%, 100% 50px, 100% 100%, calc(100% - 50px) 100%, 50px 100%, 0 100%, 0 0)`,
+        clipPath: isRtl
+          ? "polygon(50px 0%, 100% 0%, 100% 100%, 0% 100%, 0% 50px)"
+          : "polygon(50px 0%, calc(100% - 50px) 0%, 100% 50px, 100% 100%, calc(100% - 50px) 100%, 50px 100%, 0 100%, 0 0)",
         transform: `
           translate(-50%, -50%)
-          translateX(${(cardSize / 1.5) * position}px)
+          translateX(${(cardSize / 1.5) * position * direction}px)
           translateY(${isCenter ? -65 : position % 2 ? 15 : -15}px)
-          rotate(${isCenter ? 0 : position % 2 ? 2.5 : -2.5}deg)
+          rotate(${isCenter ? 0 : (position % 2 ? 2.5 : -2.5) * direction}deg)
         `,
         boxShadow: isCenter
           ? "0px 8px 0px 4px hsl(var(--border))"
@@ -110,9 +97,12 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
       }}
     >
       <span
-        className="absolute block origin-top-right rotate-45 bg-border"
+        className={cn(
+          "absolute block bg-border",
+          isRtl ? "origin-top-left -rotate-45" : "origin-top-right rotate-45"
+        )}
         style={{
-          right: -2,
+          ...(isRtl ? { left: -2 } : { right: -2 }),
           top: 48,
           width: SQRT_5000,
           height: 2,
@@ -125,7 +115,9 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
         width={50}
         height={50}
         style={{
-          boxShadow: "3px 3px 0px hsl(var(--background))",
+          boxShadow: isRtl
+            ? "-3px 3px 0px hsl(var(--background))"
+            : "3px 3px 0px hsl(var(--background))",
         }}
       />
       <h3
@@ -291,23 +283,23 @@ export const StaggerTestimonials: React.FC = () => {
               handleManualMove={handleManualMove}
               position={position}
               cardSize={cardSize}
+              isRtl={isRtl}
             />
           );
         })}
 
-        <div
-          className={cn(
-            "absolute bottom-4 left-1/2 flex -translate-x-1/2 gap-2.5",
-            isRtl && "flex-row-reverse"
-          )}
-        >
+        <div className="absolute bottom-4 left-1/2 flex -translate-x-1/2 gap-2.5">
           <Button
             onClick={() => handleManualMove(-1)}
             variant="outline"
             className="flex h-12 w-12 cursor-pointer items-center justify-center rounded-full border border-border/70 bg-card/85 shadow-sm backdrop-blur-md transition-colors hover:border-primary/50 hover:text-primary"
             aria-label="Previous testimonial"
           >
-            <ChevronLeft className="h-5 w-5" />
+            {isRtl ? (
+              <ChevronRight className="h-5 w-5" />
+            ) : (
+              <ChevronLeft className="h-5 w-5" />
+            )}
           </Button>
           <Button
             onClick={() => handleManualMove(1)}
@@ -315,7 +307,11 @@ export const StaggerTestimonials: React.FC = () => {
             className="flex h-12 w-12 cursor-pointer items-center justify-center rounded-full border border-border/70 bg-card/85 shadow-sm backdrop-blur-md transition-colors hover:border-primary/50 hover:text-primary"
             aria-label="Next testimonial"
           >
-            <ChevronRight className="h-5 w-5" />
+            {isRtl ? (
+              <ChevronLeft className="h-5 w-5" />
+            ) : (
+              <ChevronRight className="h-5 w-5" />
+            )}
           </Button>
         </div>
       </div>

@@ -140,6 +140,7 @@ export default function ContactPage() {
     { index: "01", q: t("faq.q1.question"), a: t("faq.q1.answer") },
     { index: "02", q: t("faq.q2.question"), a: t("faq.q2.answer") },
     { index: "03", q: t("faq.q3.question"), a: t("faq.q3.answer") },
+    { index: "04", q: t("faq.q4.question"), a: t("faq.q4.answer") },
   ];
 
   return (

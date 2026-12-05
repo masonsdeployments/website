@@ -1,0 +1,76 @@
+name: Sync Fork with Upstream
+
+on:
+  schedule:
+    # Check upstream every hour
+    - cron: "0 * * * *"
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: "Branch to sync (defaults to repository default branch)"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-upstream-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Sync with upstream repo
+    runs-on: ubuntu-latest
+    # Skip automatically on the mother repository
+    if: github.repository != 'wearemasons/website'
+    steps:
+      - name: Sync branch with upstream
+        env:
+          GH_TOKEN: ${{ secrets.SYNC_PAT || github.token }}
+          INPUT_BRANCH: ${{ inputs.branch }}
+        run: |
+          set -euo pipefail
+
+          repo_file=$(mktemp)
+          curl -fsSL \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}" \
+            -o "$repo_file"
+
+          is_fork=$(jq -r '.fork' "$repo_file")
+          if [ "$is_fork" != "true" ]; then
+            echo "${GITHUB_REPOSITORY} is not a fork. Skipping sync."
+            exit 0
+          fi
+
+          default_branch=$(jq -r '.default_branch' "$repo_file")
+          target_branch="${INPUT_BRANCH:-$default_branch}"
+
+          echo "Syncing ${GITHUB_REPOSITORY} (${target_branch}) with upstream..."
+
+          payload=$(jq -n --arg branch "$target_branch" '{branch: $branch}')
+          response_file=$(mktemp)
+          status_code=$(curl -sS -o "$response_file" -w "%{http_code}" \
+            -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/merge-upstream" \
+            -d "$payload")
+
+          cat "$response_file"
+          echo ""
+
+          if [ "$status_code" -eq 200 ]; then
+            echo "Sync completed successfully."
+            exit 0
+          elif [ "$status_code" -eq 409 ]; then
+            echo "::error::Merge conflict while syncing ${target_branch} with upstream. Resolve conflicts manually."
+            exit 1
+          else
+            echo "::error::Failed to sync upstream (HTTP ${status_code}). If upstream modified files under .github/workflows/, add a SYNC_PAT secret with repo + workflow scopes."
+            exit 1
+          fi

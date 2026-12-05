@@ -22,7 +22,7 @@
     "titleLine1": "Des Logiciels Taillés",
     "titleHighlight": "Pour Votre Croissance",
     "description": "Masons est un studio d'ingénierie produit au Caire. Nous concevons des applications web commerciales, des systèmes métier internes et des outils IA pensés pour convertir, faire gagner du temps à vos équipes et tenir la charge.",
-    "ctaPrimary": "Découvrir Masons Studio",
+    "ctaPrimary": "Lancer un projet",
     "ctaSecondary": "Voir nos réalisations",
     "ctaQuickBrief": "Brief rapide",
     "metrics": {
@@ -195,7 +195,7 @@
     "kicker": "Recommandations",
     "headlineStart": "Approuvé par des",
     "headlineSerif": "Leaders Techniques",
-    "description": "Retours de CTO, responsables ingénierie, jurys techniques et collaborateurs ayant vu l'équipe à l'œuvre.",
+    "description": "Retours de CTO, ingénieurs seniors, mentors et jurys techniques ayant vu notre travail en action.",
     "t0": {
       "text": "En jugeant le hackathon GDG Cairo, Masons s'est distingué par sa profondeur technique et son énergie d'équipe. Top 7 amplement mérité.",
       "by": "Mohamed, Développeur Android Senior @ Yassir & Juge Hackathon GDG"
@@ -208,21 +208,9 @@
       "text": "Masons a apporté une belle dynamique au hackathon. Leur résolution de problèmes allie rigueur technique et sens concret du terrain.",
       "by": "Qamar, Développeur Android @ Yassir & Juge Hackathon GDG"
     },
-    "t3": {
-      "text": "L'esprit collaboratif chez Masons est rare. Nous nous sommes sentis pleinement intégrés dès le premier jour.",
-      "by": "Collectif de Stagiaires @ Masons"
-    },
     "t4": {
       "text": "En évaluant leur projet NASA, j'ai été marqué par leur niveau technique et encore plus par leur cohésion d'équipe. Une culture à part.",
       "by": "Ayman, CTO @ North West Africa Nokia"
-    },
-    "t5": {
-      "text": "Masons cultive un cadre où l'on progresse sans cesse. Cette exigence tire toute l'équipe vers le haut.",
-      "by": "Abdelaziz, Co-Fondateur @ Masons"
-    },
-    "t6": {
-      "text": "Chez Masons, nous misons sur la confiance, la curiosité et le soin du métier. Chaque jalon reflète l'engagement commun de l'équipe.",
-      "by": "Seif, Fondateur @ Masons"
     },
     "t7": {
       "text": "Seif a démontré une vraie maîtrise technique et un leadership clair à DEPI. Il entraîne les équipes par l'exemple avec rigueur.",
@@ -233,22 +221,26 @@
     "kicker": "FAQ",
     "headlineStart": "Réponses",
     "headlineSerif": "Directes",
-    "description": "Ce que les fondateurs et dirigeants nous demandent avant de démarrer un projet.",
+    "description": "Ce que les fondateurs et dirigeants demandent sur les tarifs, la propriété du code, les ajustements et le suivi avant de démarrer.",
     "q1": {
-      "question": "Comment se déroule une mission avec Masons ?",
-      "answer": "Tout commence par un appel de cadrage centré sur vos objectifs commerciaux, suivi d'un calendrier clair par jalons. Vous avez accès chaque semaine aux versions de test et directement aux ingénieurs."
+      "question": "Comment tarifez-vous et structurez-vous vos missions ?",
+      "answer": "Nous proposons deux formats : des projets à périmètre fixe découpés en jalons, ou des sprints d'ingénierie mensuels. Après l'appel de cadrage, vous recevez une proposition écrite détaillant livrables, calendrier et paiements liés aux versions livrées en préproduction. Vous connaissez le budget exact avant le démarrage."
     },
     "q2": {
-      "question": "Quelles technologies utilisez-vous ?",
-      "answer": "Nous choisissons des outils éprouvés selon vos objectifs produit, votre calendrier et votre budget : Next.js, TypeScript, Go, Python, Convex, Postgres, Stripe et APIs IA en production."
+      "question": "Qui détient le code source et la propriété intellectuelle ?",
+      "answer": "Vous détenez 100 % du code, des maquettes, de l'infrastructure cloud et de la propriété intellectuelle dès le règlement. Nous travaillons sur les dépôts de votre organisation GitHub ou GitLab et déployons sur vos propres comptes cloud pour vous laisser le contrôle total dès le premier jour."
     },
     "q3": {
-      "question": "En combien de temps peut-on passer en production ?",
-      "answer": "La plupart des applications commerciales et MVP sortent en 6 à 16 semaines, et les plateformes d'acquisition ou tableaux de bord métier encore plus vite."
+      "question": "Comment gérez-vous les changements de périmètre en cours de projet ?",
+      "answer": "Les priorités évoluent dès que les utilisateurs testent la préproduction. Pour chaque ajout ou ajustement, nous chiffrons l'impact sur les délais et le budget avant de coder. Vous pouvez remplacer un élément équivalent du jalon en cours ou valider un sprint complémentaire dédié."
     },
     "q4": {
-      "question": "Qu'est-ce qui distingue Masons d'une agence classique ?",
-      "answer": "Nous raisonnons en propriétaires de produit, pas en exécutants de tickets. Vous travaillez avec les fondateurs, sans forfait gonflé, pour un logiciel conçu pour rapporter."
+      "question": "Que se passe-t-il après la mise en ligne ?",
+      "answer": "Chaque projet inclut une garantie post-lancement de 30 jours couvrant les correctifs, la stabilité et la passation. Ensuite, vous pouvez poursuivre avec un sprint mensuel flexible pour faire évoluer le produit, ou reprendre la main en interne grâce à une base de code documentée."
+    },
+    "q5": {
+      "question": "Qui développe notre produit, et signez-vous des NDA ?",
+      "answer": "Les ingénieurs fondateurs rencontrés lors du cadrage conçoivent, développent et déploient votre produit. Vous validez l'avancement chaque semaine en préproduction, et nous signons un NDA mutuel avant tout partage de spécifications ou de données métier."
     }
   },
   "CTA": {
@@ -350,6 +342,19 @@
         "bio": "Conçoit des APIs propres, des intégrations paiement et CRM ainsi que des automatisations en arrière-plan pour faire tourner les opérations client sans accroc.",
         "tags": ["Conception API", "Intégrations", "Automatisations"]
       }
+    },
+    "founderNotes": {
+      "kicker": "Le Mot des Fondateurs",
+      "seif": {
+        "quote": "Chez Masons, nous misons sur la confiance, la curiosité et le soin du métier. Chaque jalon reflète l'engagement commun de l'équipe.",
+        "author": "Seif Zakaria",
+        "role": "Fondateur @ Masons"
+      },
+      "abdelaziz": {
+        "quote": "Masons cultive un cadre où l'on progresse sans cesse. Cette exigence tire toute l'équipe vers le haut.",
+        "author": "Abdelaziz Amr",
+        "role": "Co-Fondateur @ Masons"
+      }
     }
   },
   "ContactPage": {
@@ -361,8 +366,8 @@
     "contactMethods": {
       "email": {
         "title": "Écrivez-nous",
-        "description": "Écrivez à wearemasonsteam@gmail.com. Un fondateur lit chaque message.",
-        "action": "wearemasonsteam@gmail.com",
+        "description": "Écrivez à hello@wearemasons.com. Un fondateur lit chaque message.",
+        "action": "hello@wearemasons.com",
         "openAction": "Ouvrir l'email",
         "copyAction": "Copier l'adresse email",
         "copiedToast": "Adresse email copiée dans le presse-papiers."
@@ -430,16 +435,20 @@
     "faqHeadlineSerif": "Fréquentes",
     "faq": {
       "q1": {
-        "question": "Comment travaillez-vous avec vos clients ?",
-        "answer": "Nous démarrons par un appel de cadrage aligné sur vos objectifs de revenus, puis livrons chaque semaine avec démo en préproduction."
+        "question": "Comment tarifez-vous vos missions ?",
+        "answer": "Nous travaillons au forfait par jalons ou en sprints mensuels. Vous recevez une proposition écrite détaillant livrables, délais et paiements avant le démarrage."
       },
       "q2": {
-        "question": "Quel est le délai habituel d'un projet ?",
-        "answer": "La plupart des projets commerciaux sortent en 6 à 16 semaines selon le périmètre, et encore plus vite pour des plateformes ciblées ou dashboards."
+        "question": "Qui détient le code source et la propriété intellectuelle ?",
+        "answer": "Vous détenez 100 % du code, des maquettes et des comptes cloud dès le règlement. Nous poussons le code sur votre organisation GitHub ou GitLab dès le premier jour."
       },
       "q3": {
-        "question": "Travaillez-vous avec des startups et des entreprises établies ?",
-        "answer": "Oui. Nous lançons les premières versions des fondateurs financés et remplaçons les tableurs bricolés par de vrais outils métier."
+        "question": "Comment gérez-vous les changements de périmètre ?",
+        "answer": "Nous chiffrons l'impact sur les délais et le coût avant de développer tout changement. Vous pouvez arbitrer avec le jalon en cours ou valider un sprint complémentaire."
+      },
+      "q4": {
+        "question": "Quel support proposez-vous après la mise en ligne ?",
+        "answer": "Chaque mise en ligne inclut une garantie de 30 jours pour les correctifs et la stabilité. Vous pouvez ensuite poursuivre en sprint mensuel ou reprendre la base documentée en interne."
       }
     }
   },
@@ -475,7 +484,7 @@
     "copyFallback": "Écrivez-nous à",
     "formAction": "Ouvrir le formulaire",
     "studioAction": "Masons Studio",
-    "responseNote": "Réponse sous 24h · wearemasonsteam@gmail.com"
+    "responseNote": "Réponse sous 24h · hello@wearemasons.com"
   },
   "LinksPage": {
     "backHome": "Site Web",
@@ -511,7 +520,21 @@
         "subtitle": "Les ingénieurs fondateurs derrière 20+ projets livrés et 10M+ EGP/mois de volume client"
       }
     },
-    "productsHeading": "Produits & Héritage",
+    "portfoliosHeading": "Portfolios des Fondateurs",
+    "portfolios": {
+      "seif": {
+        "title": "Seif",
+        "subtitle": "Seif Zakaria"
+      },
+      "sizif": {
+        "title": "SiZiF",
+        "subtitle": "Sherif Lotfy"
+      },
+      "z3ln": {
+        "title": "z3ln",
+        "subtitle": "Ahmed Khaled"
+      }
+    },
     "socialsHeading": "Ailleurs en ligne",
     "quickBriefLabel": "Ouvrir le brief rapide",
     "quickBriefMeta": "Réponse 24h"

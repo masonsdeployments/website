@@ -22,7 +22,7 @@
     "titleLine1": "Software Engineered",
     "titleHighlight": "for Real Growth",
     "description": "Masons is a Cairo engineering studio building commercial web apps, internal operations systems, and applied AI that convert visitors, save team hours, and hold up under load.",
-    "ctaPrimary": "Visit Masons Studio",
+    "ctaPrimary": "Start a project",
     "ctaSecondary": "See our work",
     "ctaQuickBrief": "Quick brief",
     "metrics": {
@@ -195,7 +195,7 @@
     "kicker": "Endorsements",
     "headlineStart": "Backed by",
     "headlineSerif": "Leaders & Builders",
-    "description": "Notes from CTOs, senior engineering leaders, technical judges, and teammates who have seen us deliver.",
+    "description": "Notes from CTOs, senior engineers, mentors, and technical judges who have seen us ship.",
     "t0": {
       "text": "Judging the GDG Cairo hackathon, Masons stood out for their engineering depth and strong team energy. Top 7 well deserved.",
       "by": "Mohamed, Senior Android Developer @ Yassir & GDG Hackathon Judge"
@@ -208,21 +208,9 @@
       "text": "Masons brought strong positive energy to the hackathon. Their problem-solving is technical and grounded in real human needs.",
       "by": "Qamar, Android Developer @ Yassir & GDG Hackathon Judge"
     },
-    "t3": {
-      "text": "The collaborative spirit at Masons is unmatched. We felt part of the team from day one.",
-      "by": "Collective of Interns @ Masons"
-    },
     "t4": {
       "text": "Judging their NASA project, I was impressed by their technical skills and blown away by their team dynamics. Special culture.",
       "by": "Ayman, CTO @ North West Africa Nokia"
-    },
-    "t5": {
-      "text": "Masons builds an environment where learning stays constant. The growth mindset here pushes the whole team forward.",
-      "by": "Abdelaziz, Co-Founder @ Masons"
-    },
-    "t6": {
-      "text": "At Masons, we focus on trust, curiosity, and steady craft. Each milestone reflects the team's dedication and shared vision.",
-      "by": "Seif, Founder @ Masons"
     },
     "t7": {
       "text": "Seif showed strong technical depth and leadership at DEPI. He leads by example and moves teams with clarity and focus.",
@@ -233,22 +221,26 @@
     "kicker": "FAQ",
     "headlineStart": "Straight",
     "headlineSerif": "Answers",
-    "description": "What founders and business owners ask before bringing Masons onto a build.",
+    "description": "What founders and operators ask about pricing, ownership, scope, and support before we start.",
     "q1": {
-      "question": "How do you work with clients?",
-      "answer": "We start with a focused scoping call around your revenue goals and constraints, then lock a clear milestone plan. You get live staging links, weekly demos, and open access to the engineers shipping your product."
+      "question": "How do you price and structure engagements?",
+      "answer": "We offer two models: fixed-scope milestone builds and monthly engineering sprints. After a scoping call, you receive a written proposal with deliverables, timelines, and payment stages tied to shipped staging builds. You know the full cost before we write a line of code."
     },
     "q2": {
-      "question": "What technology stack do you use?",
-      "answer": "We choose proven tools based on your product goals, timeline, and budget. Our day-to-day toolkit spans Next.js, TypeScript, Go, Python, Convex, Postgres, Stripe, and production AI APIs."
+      "question": "Who owns the source code and intellectual property?",
+      "answer": "You own 100% of the code, designs, cloud infrastructure, and intellectual property upon payment. We commit to repositories under your GitHub or GitLab organization and deploy to your own cloud accounts, so you hold full control from day one."
     },
     "q3": {
-      "question": "How fast can we get to production?",
-      "answer": "Most commercial web apps and MVPs launch in 6 to 16 weeks, with high-impact landing systems and internal dashboards shipping even faster in focused sprints."
+      "question": "How do you handle scope changes mid-project?",
+      "answer": "Product priorities shift once real users test staging builds. When you want to add or change a feature, we quote the timeline and cost impact upfront before touching code. You can swap out equal-effort items from the current milestone or approve a separate add-on sprint."
     },
     "q4": {
-      "question": "What makes Masons different from a typical agency?",
-      "answer": "We think like product owners, not ticket takers. You work with the founding engineers, avoid bloated retainers, and get software engineered to earn its keep."
+      "question": "What happens after launch?",
+      "answer": "Every build includes a 30-day post-launch warranty covering bugs, performance regressions, and deployment handoff. Beyond that, you can keep us on a flexible monthly sprint for new features and monitoring, or hand the documented codebase to your internal team."
+    },
+    "q5": {
+      "question": "Who builds our product, and do you sign NDAs?",
+      "answer": "The founding engineers you meet during scoping design, build, and deploy your software. We review progress on live staging links each week, and we sign a mutual NDA before you share specifications, metrics, or internal workflows."
     }
   },
   "CTA": {
@@ -350,6 +342,19 @@
         "bio": "Designs clean service APIs, payment and CRM integrations, and background automation pipelines. Focused on dependable server foundations that keep business operations moving.",
         "tags": ["API Design", "Integrations", "Automation Pipelines"]
       }
+    },
+    "founderNotes": {
+      "kicker": "From the Founders",
+      "seif": {
+        "quote": "At Masons, we focus on trust, curiosity, and steady craft. Each milestone reflects the team's dedication and shared vision.",
+        "author": "Seif Zakaria",
+        "role": "Founder @ Masons"
+      },
+      "abdelaziz": {
+        "quote": "Masons builds an environment where learning stays constant. The growth mindset here pushes the whole team forward.",
+        "author": "Abdelaziz Amr",
+        "role": "Co-Founder @ Masons"
+      }
     }
   },
   "ContactPage": {
@@ -361,8 +366,8 @@
     "contactMethods": {
       "email": {
         "title": "Email Us",
-        "description": "Write anytime at wearemasonsteam@gmail.com. A founder reads each message.",
-        "action": "wearemasonsteam@gmail.com",
+        "description": "Write anytime at hello@wearemasons.com. A founder reads each message.",
+        "action": "hello@wearemasons.com",
         "openAction": "Open email",
         "copyAction": "Copy email address",
         "copiedToast": "Email address copied to clipboard."
@@ -430,16 +435,20 @@
     "faqHeadlineSerif": "Questions",
     "faq": {
       "q1": {
-        "question": "How do you work with clients?",
-        "answer": "We start with a scoping call tied to your business targets, then ship in weekly sprints with live staging demos."
+        "question": "How do you price and structure engagements?",
+        "answer": "We work on fixed-scope milestone builds or monthly engineering sprints. You receive a clear written proposal with deliverables, timelines, and milestone payments before work starts."
       },
       "q2": {
-        "question": "What is a standard project timeline?",
-        "answer": "Most commercial builds launch in 6 to 16 weeks depending on scope, with focused landing systems and dashboards shipping sooner."
+        "question": "Who owns the source code and IP?",
+        "answer": "You own 100% of the code, designs, and cloud accounts upon payment. We commit straight into your GitHub or GitLab organization from day one."
       },
       "q3": {
-        "question": "Do you work with early-stage founders and growing businesses?",
-        "answer": "Yes. We build v1 products for funded founders and replace messy spreadsheets with live dashboards for established operators."
+        "question": "How do you handle scope changes mid-project?",
+        "answer": "We estimate the cost and timeline impact upfront before building any change. You can swap equal-effort items inside the current milestone or approve a clean add-on sprint."
+      },
+      "q4": {
+        "question": "What post-launch support do you offer?",
+        "answer": "Every release includes a 30-day bug and stabilization warranty. After launch, you can continue on a flexible monthly sprint or take over the documented codebase internally."
       }
     }
   },
@@ -475,7 +484,7 @@
     "copyFallback": "Email us at",
     "formAction": "Open contact form",
     "studioAction": "Masons Studio",
-    "responseNote": "Replies within 24 hours · wearemasonsteam@gmail.com"
+    "responseNote": "Replies within 24 hours · hello@wearemasons.com"
   },
   "LinksPage": {
     "backHome": "Website",
@@ -511,7 +520,21 @@
         "subtitle": "The founding engineers behind 20+ shipped builds and 10M+ EGP in monthly client volume"
       }
     },
-    "productsHeading": "Flagship & Legacy Builds",
+    "portfoliosHeading": "Founder Portfolios",
+    "portfolios": {
+      "seif": {
+        "title": "Seif",
+        "subtitle": "Seif Zakaria"
+      },
+      "sizif": {
+        "title": "SiZiF",
+        "subtitle": "Sherif Lotfy"
+      },
+      "z3ln": {
+        "title": "z3ln",
+        "subtitle": "Ahmed Khaled"
+      }
+    },
     "socialsHeading": "Elsewhere",
     "quickBriefLabel": "Open quick project brief",
     "quickBriefMeta": "24h reply"
